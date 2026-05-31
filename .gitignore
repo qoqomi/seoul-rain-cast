@@ -1,0 +1,24 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+*.csv
+*.parquet
+*.pkl
+*.h5
+
+# Models
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# macOS
+.DS_Store
